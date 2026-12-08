@@ -1,0 +1,256 @@
+{
+  "title": "Gestione pratiche dello sportello",
+  "description": "Elenco delle richieste presentate allo sportello, con stato, scadenza e aggiornamenti operativi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-sportello",
+      "title": "Pratiche dello sportello",
+      "description": "Richieste in corso e relative scadenze, con una vista rapida degli stati di lavorazione.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "18"
+        },
+        {
+          "label": "In istruttoria",
+          "value": "7"
+        },
+        {
+          "label": "In attesa di integrazione",
+          "value": "4"
+        },
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Richiedente",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-0271",
+          "Agevolazione trasporto",
+          "Nubi",
+          "In istruttoria",
+          "18/06/2026"
+        ],
+        [
+          "SP-0272",
+          "Iscrizione doposcuola",
+          "Vela",
+          "Da verificare",
+          "19/06/2026"
+        ],
+        [
+          "SP-0273",
+          "Contributo utenze",
+          "Lumo",
+          "In attesa di integrazione",
+          "20/06/2026"
+        ],
+        [
+          "SP-0274",
+          "Permesso di occupazione",
+          "Riva",
+          "Pronta per risposta",
+          "21/06/2026"
+        ],
+        [
+          "SP-0275",
+          "Accesso archivio civico",
+          "Brina",
+          "In istruttoria",
+          "22/06/2026"
+        ],
+        [
+          "SP-0276",
+          "Iscrizione doposcuola",
+          "Solea",
+          "Da verificare",
+          "23/06/2026"
+        ],
+        [
+          "SP-0277",
+          "Agevolazione trasporto",
+          "Timo",
+          "In attesa di integrazione",
+          "24/06/2026"
+        ],
+        [
+          "SP-0278",
+          "Contributo utenze",
+          "Nubi",
+          "In istruttoria",
+          "25/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Richiedente",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "integrazioni-richieste",
+      "title": "Integrazioni richieste",
+      "description": "Pratiche per cui occorre acquisire o verificare informazioni aggiuntive prima di proseguire.",
+      "metrics": [
+        {
+          "label": "In attesa di risposta",
+          "value": "4"
+        },
+        {
+          "label": "Ricevute oggi",
+          "value": "2"
+        },
+        {
+          "label": "Scadenze vicine",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Elemento richiesto",
+        "Richiedente",
+        "Data richiesta",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-0263",
+          "Dichiarazione di residenza",
+          "Vela",
+          "12/06/2026",
+          "In attesa"
+        ],
+        [
+          "SP-0266",
+          "Attestazione di frequenza",
+          "Lumo",
+          "13/06/2026",
+          "Ricevuta"
+        ],
+        [
+          "SP-0268",
+          "Consenso al trattamento",
+          "Riva",
+          "14/06/2026",
+          "In attesa"
+        ],
+        [
+          "SP-0269",
+          "Prova di pagamento",
+          "Nubi",
+          "14/06/2026",
+          "In verifica"
+        ],
+        [
+          "SP-0270",
+          "Dichiarazione sostitutiva",
+          "Timo",
+          "15/06/2026",
+          "Ricevuta"
+        ],
+        [
+          "SP-0273",
+          "Attestazione di residenza",
+          "Solea",
+          "15/06/2026",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Elemento richiesto",
+        "Richiedente",
+        "Data richiesta",
+        "Stato"
+      ]
+    },
+    {
+      "id": "scadenze-in-arrivo",
+      "title": "Scadenze in arrivo",
+      "description": "Promemoria delle pratiche prossime alla scadenza, ordinate per data e attività prevista.",
+      "metrics": [
+        {
+          "label": "Entro 3 giorni",
+          "value": "3"
+        },
+        {
+          "label": "Entro 7 giorni",
+          "value": "5"
+        },
+        {
+          "label": "Scadute",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Attività prevista",
+        "Referente ufficio"
+      ],
+      "rows": [
+        [
+          "SP-0271",
+          "Agevolazione trasporto",
+          "18/06/2026",
+          "Concludere istruttoria",
+          "Lumo"
+        ],
+        [
+          "SP-0272",
+          "Iscrizione doposcuola",
+          "19/06/2026",
+          "Verificare requisiti",
+          "Vela"
+        ],
+        [
+          "SP-0273",
+          "Contributo utenze",
+          "20/06/2026",
+          "Attendere integrazione",
+          "Nubi"
+        ],
+        [
+          "SP-0274",
+          "Permesso di occupazione",
+          "21/06/2026",
+          "Preparare risposta",
+          "Riva"
+        ],
+        [
+          "SP-0275",
+          "Accesso archivio civico",
+          "22/06/2026",
+          "Completare verifica",
+          "Timo"
+        ],
+        [
+          "SP-0276",
+          "Iscrizione doposcuola",
+          "23/06/2026",
+          "Valutare documenti",
+          "Solea"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Attività prevista",
+        "Referente ufficio"
+      ]
+    }
+  ]
+}
